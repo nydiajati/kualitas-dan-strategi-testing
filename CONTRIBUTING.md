@@ -1,4 +1,4 @@
-# Panduan Kontribusi & Definition of Done (DoD) — ShopNGo
+# Panduan Kontribusi & Definition of Done (DoD)
 
 Dokumen ini menetapkan standar kualitas (*Quality Gates*) dan aturan kolaborasi repositori yang wajib dipatuhi oleh seluruh anggota tim pengembang sebelum menggabungkan (*merge*) kode ke branch utama (`main`).
 
